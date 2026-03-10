@@ -1,59 +1,59 @@
+import Image from 'next/image'
 import Link from 'next/link'
 
 export default function Footer() {
   return (
-    <footer className="border-t-4 border-black bg-brutalist-yellow mt-20">
-      <div className="container mx-auto px-6 py-12">
-        <div className="grid md:grid-cols-4 gap-8">
-          <div>
-            <h3 className="text-2xl font-black uppercase mb-4">⚡ Iron Oracle</h3>
-            <p className="font-bold text-sm">
-              AI-POWERED GYM MOTIVATION THAT ACTUALLY GETS YOU TO THE GYM
+    <footer className="bg-[#0D0D0D] border-t border-white/5">
+      <div className="max-w-6xl mx-auto px-6 py-16">
+        <div className="grid md:grid-cols-4 gap-10">
+
+          {/* Brand */}
+          <div className="md:col-span-2">
+            <div className="flex items-center gap-2.5 mb-4">
+              <Image src="/app_icon.png" alt="Iron Oracle" width={32} height={32} className="rounded-xl" />
+              <span className="text-lg font-black text-white">Iron Oracle</span>
+            </div>
+            <p className="text-gray-500 text-sm leading-relaxed max-w-xs">
+              The AI fitness coach that doesn&apos;t let you make excuses. Built for people who actually want to change.
             </p>
+            <a
+              href="https://play.google.com/store"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 mt-6 bg-primary/10 hover:bg-primary/20 border border-primary/20 text-primary text-sm font-semibold px-4 py-2.5 rounded-lg transition-all"
+            >
+              Download on Google Play →
+            </a>
           </div>
 
+          {/* Legal */}
           <div>
-            <h4 className="text-lg font-black uppercase mb-4">Product</h4>
-            <ul className="space-y-2">
+            <h4 className="text-white font-semibold text-sm uppercase tracking-wider mb-4">Legal</h4>
+            <ul className="space-y-3">
               <li>
-                <a href="https://play.google.com/store" className="font-bold text-sm hover:underline">
-                  Download App
-                </a>
-              </li>
-              <li>
-                <Link href="/#features" className="font-bold text-sm hover:underline">
-                  Features
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="text-lg font-black uppercase mb-4">Legal</h4>
-            <ul className="space-y-2">
-              <li>
-                <Link href="/privacy-policy" className="font-bold text-sm hover:underline">
+                <Link href="/privacy-policy" className="text-gray-500 hover:text-white text-sm transition-colors">
                   Privacy Policy
                 </Link>
               </li>
               <li>
-                <Link href="/terms" className="font-bold text-sm hover:underline">
+                <Link href="/terms" className="text-gray-500 hover:text-white text-sm transition-colors">
                   Terms of Service
                 </Link>
               </li>
             </ul>
           </div>
 
+          {/* Support */}
           <div>
-            <h4 className="text-lg font-black uppercase mb-4">Support</h4>
-            <ul className="space-y-2">
+            <h4 className="text-white font-semibold text-sm uppercase tracking-wider mb-4">Support</h4>
+            <ul className="space-y-3">
               <li>
-                <Link href="/contact" className="font-bold text-sm hover:underline">
-                  Contact Us
+                <Link href="/contact" className="text-gray-500 hover:text-white text-sm transition-colors">
+                  Contact
                 </Link>
               </li>
               <li>
-                <a href="mailto:support@ironoracle.in" className="font-bold text-sm hover:underline">
+                <a href="mailto:support@ironoracle.in" className="text-gray-500 hover:text-white text-sm transition-colors">
                   support@ironoracle.in
                 </a>
               </li>
@@ -61,8 +61,9 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t-4 border-black mt-8 pt-8 text-center">
-          <p className="font-black uppercase text-sm">&copy; 2026 Iron Oracle. All rights reserved.</p>
+        <div className="border-t border-white/5 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+          <p className="text-gray-600 text-sm">&copy; 2026 Iron Oracle. All rights reserved.</p>
+          <p className="text-gray-700 text-xs">Made for grinders, by grinders.</p>
         </div>
       </div>
     </footer>
